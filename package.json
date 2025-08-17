@@ -1,0 +1,25 @@
+{
+    "name": "testing-practice",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "jest",
+        "watch": "jest --watch *.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Kamocca1/testing-practice.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "bugs": {
+        "url": "https://github.com/Kamocca1/testing-practice/issues"
+    },
+    "homepage": "https://github.com/Kamocca1/testing-practice#readme",
+    "devDependencies": {
+        "jest": "^30.0.5"
+    }
+}
